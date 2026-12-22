@@ -1,6 +1,6 @@
 # MoodChat | Mobile chat app
 
-MoodChat suggests activities based on the tone of a message. The interface was built in FlutterFlow. This overview shows the mobile experience without requiring a FlutterFlow project export.
+I built MoodChat in FlutterFlow to suggest activities based on the tone of a chat message. This repository contains the Flask API and MySQL database setup. The screenshots below show the mobile interface.
 
 **Tools** · FlutterFlow · Python Flask · MySQL · HuggingFace · ngrok
 
